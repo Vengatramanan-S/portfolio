@@ -1,0 +1,63 @@
+
+<section class="skills section-padding" id="skills">
+
+  <div class="container">
+
+    <div class="section-label">
+      <span>02 / TECHNICAL EXPERTISE</span>
+    </div>
+
+    <div class="skills-heading">
+      <div>
+        <h2>
+          My technical<br>
+          <span>toolkit.</span>
+        </h2>
+      </div>
+
+      <p>
+        The technologies and tools I use to turn ideas
+        into functional, scalable applications.
+      </p>
+    </div>
+
+    <div class="skills-list">
+
+      @for (group of skillGroups; track group.number) {
+
+        <article class="skill-row">
+
+          <div class="skill-number">
+            {{ group.number }}
+          </div>
+
+          <div class="skill-info">
+            <h3>{{ group.category }}</h3>
+            <p>{{ group.description }}</p>
+          </div>
+
+          <div class="skill-tags">
+            @for (skill of group.skills; track skill) {
+              <span>{{ skill }}</span>
+            }
+          </div>
+
+          <div class="skill-arrow">↗</div>
+
+        </article>
+
+      }
+
+    </div>
+
+    <div class="learning-note">
+      <span class="learning-dot"></span>
+      <p>
+        Currently exploring
+        <strong>Python, Linux Automation & AI Development.</strong>
+      </p>
+    </div>
+
+  </div>
+
+</section>

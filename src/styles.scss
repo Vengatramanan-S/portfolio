@@ -1,0 +1,429 @@
+
+/* ==========================================
+   GOOGLE FONTS
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap');
+
+
+/* ==========================================
+   ROOT VARIABLES
+========================================== */
+
+:root {
+  --bg: #101010;
+  --surface: #181818;
+  --surface-light: #202020;
+
+  --text: #f5f5f5;
+  --muted: #99999f;
+
+  --accent: #b8ff65;
+  --border: #292929;
+
+  --font-main: 'DM Mono', monospace;
+  --font-mono: 'DM Mono', monospace;
+
+  --transition: all 0.3s ease;
+}
+
+
+/* ==========================================
+   GLOBAL RESET
+========================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font-main);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+  font-size: 13px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-main);
+  font-size: 13px;
+  line-height: 1.7;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: var(--accent);
+  color: #101010;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+
+/* ==========================================
+   TYPOGRAPHY
+========================================== */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--text);
+}
+
+h1 {
+  font-size: clamp(2.2rem, 5vw, 4rem);
+}
+
+h2 {
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+}
+
+h3 {
+  font-size: clamp(1.2rem, 2.5vw, 1.6rem);
+}
+
+p {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+small {
+  font-size: 10px;
+}
+
+.section-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--accent);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+
+/* ==========================================
+   GLOBAL LAYOUT
+========================================== */
+
+.container {
+  width: min(1120px, 88%);
+  margin: 0 auto;
+}
+
+.section-padding {
+  padding: 120px 0;
+}
+
+section {
+  position: relative;
+}
+
+
+/* ==========================================
+   BUTTONS
+========================================== */
+
+button,
+.btn,
+a.btn {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  transition: var(--transition);
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+
+/* ==========================================
+   FORM ELEMENTS
+========================================== */
+
+input,
+textarea,
+select {
+  width: 100%;
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  padding: 12px 14px;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--muted);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--accent);
+  outline: none;
+}
+
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #383838;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}
+
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 1024px) {
+
+  .container {
+    width: 90%;
+  }
+
+  .section-padding {
+    padding: 100px 0;
+  }
+
+}
+
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 768px) {
+
+  html {
+    font-size: 12px;
+    scroll-padding-top: 70px;
+  }
+
+  body {
+    font-size: 11px;
+  }
+
+  .container {
+    width: 90%;
+  }
+
+  .section-padding {
+    padding: 75px 0;
+  }
+
+  h1 {
+    font-size: 27px;
+    line-height: 1.3;
+  }
+
+  h2 {
+    font-size: 22px;
+    line-height: 1.35;
+  }
+
+  h3 {
+    font-size: 15px;
+  }
+
+  h4 {
+    font-size: 13px;
+  }
+
+  p {
+    font-size: 11px;
+    line-height: 1.7;
+  }
+
+  small {
+    font-size: 9px;
+  }
+
+  .section-label {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+  }
+
+  button,
+  .btn,
+  a.btn {
+    font-size: 10px;
+  }
+
+  input,
+  textarea,
+  select {
+    font-size: 11px;
+    padding: 10px 12px;
+  }
+
+}
+
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 480px) {
+
+  html {
+    font-size: 11px;
+  }
+
+  .container {
+    width: 92%;
+  }
+
+  .section-padding {
+    padding: 65px 0;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  h3 {
+    font-size: 13px;
+  }
+
+  p {
+    font-size: 10px;
+    line-height: 1.65;
+  }
+
+  .section-label {
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  button,
+  .btn,
+  a.btn {
+    font-size: 9px;
+  }
+
+  input,
+  textarea,
+  select {
+    font-size: 10px;
+  }
+
+}
+
+
+/* ==========================================
+   EXTRA SMALL DEVICES
+========================================== */
+
+@media (max-width: 380px) {
+
+  .container {
+    width: 93%;
+  }
+
+  .section-padding {
+    padding: 55px 0;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  h2 {
+    font-size: 18px;
+  }
+
+  h3 {
+    font-size: 12px;
+  }
+
+  p {
+    font-size: 9px;
+    line-height: 1.6;
+  }
+
+  small {
+    font-size: 8px;
+  }
+
+  .section-label {
+    font-size: 8px;
+  }
+
+}
+
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+}

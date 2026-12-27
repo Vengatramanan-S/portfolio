@@ -1,0 +1,75 @@
+
+<section class="about section-padding" id="about">
+
+  <div class="container">
+
+    <div class="section-label">
+      <span>01 / ABOUT ME</span>
+    </div>
+
+    <div class="about-layout">
+
+      <div class="about-heading">
+        <h2>
+          More than just<br>
+          <span class="outline">writing code.</span>
+        </h2>
+
+        <div class="about-decoration">
+          <span>VS.</span>
+          <span>DEVELOPER / 2026</span>
+        </div>
+      </div>
+
+      <div class="about-content">
+
+        <p class="about-intro">
+          I'm <span>Vengatramanan S</span>, a software developer
+          passionate about building reliable, scalable and
+          meaningful digital products.
+        </p>
+
+        <p>
+          Currently working as a Senior Software Developer at
+          L&T Construction, Chennai, where I contribute to
+          enterprise application development, process automation,
+          feature enhancements and issue resolution.
+        </p>
+
+        <p>
+          With 3+ years of experience, I work across backend,
+          frontend and database technologies. I enjoy understanding
+          business problems and converting them into practical
+          technical solutions.
+        </p>
+
+        <p>
+          I'm also exploring Python, Linux automation and
+          AI-powered applications to continuously expand
+          my engineering skills.
+        </p>
+
+        <div class="interests">
+          @for (interest of interests; track interest) {
+            <span>{{ interest }}</span>
+          }
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="highlights">
+
+      @for (item of highlights; track item.label) {
+        <div class="highlight-card">
+          <h3>{{ item.value }}</h3>
+          <p>{{ item.label }}</p>
+        </div>
+      }
+
+    </div>
+
+  </div>
+
+</section>

@@ -1,0 +1,60 @@
+
+<section class="projects section-padding" id="projects">
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="section-label">04 / SELECTED WORK</span>
+      <h2>Projects that solve <span>real problems.</span></h2>
+    </div>
+
+    <div class="project-filters">
+      @for (category of categories; track category) {
+        <button
+          [class.active]="selectedCategory() === category"
+          (click)="setCategory(category)">
+          {{ category }}
+        </button>
+      }
+    </div>
+
+    <div class="project-list">
+      @for (project of filteredProjects(); track project.number) {
+        <article class="project-row">
+
+          <span class="project-number">{{ project.number }}</span>
+
+          <div class="project-info">
+            <span class="project-category">{{ project.category }}</span>
+
+            <h3>{{ project.name }}</h3>
+
+            <p>{{ project.description }}</p>
+
+            <div class="tech-stack">
+              @for (tech of project.technologies; track tech) {
+                <span>{{ tech }}</span>
+              }
+            </div>
+
+            <ul class="project-highlights">
+              @for (highlight of project.highlights; track highlight) {
+                <li>{{ highlight }}</li>
+              }
+            </ul>
+          </div>
+
+          <a
+            class="project-link"
+            [href]="project.github"
+            target="_blank"
+            rel="noopener noreferrer">
+            <span>View project</span>
+            <span class="arrow">↗</span>
+          </a>
+
+        </article>
+      }
+    </div>
+
+  </div>
+</section>

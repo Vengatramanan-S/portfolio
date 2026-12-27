@@ -1,0 +1,85 @@
+
+<section class="hero" id="home">
+
+  <div class="hero-background">
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+  </div>
+
+  <div class="container hero-container">
+
+    <div class="availability">
+      <span class="availability-dot"></span>
+      OPEN TO CONNECT & COLLABORATE
+    </div>
+
+    <div class="hero-content">
+
+      <p class="intro-text">HELLO, I'M {{ name }}</p>
+
+      <h1>
+        Building<br>
+        <span class="outline-text">digital</span>
+        experiences<br>
+        that <span class="accent-text">matter.</span>
+      </h1>
+
+      <div class="hero-description">
+
+        <p>
+          I'm a <strong>Senior Software Developer</strong>
+          based in Chennai, India. I build scalable web
+          applications and transform complex ideas into
+          practical digital solutions.
+        </p>
+
+      </div>
+
+      <div class="hero-actions">
+
+        <a href="#projects" class="primary-button">
+          Explore My Work
+          <span>↗</span>
+        </a>
+
+        <a
+          href="assets/resume.pdf"
+          class="secondary-button"
+          target="_blank"
+          rel="noopener noreferrer">
+          Download Resume
+          <span>↓</span>
+        </a>
+
+      </div>
+
+      <div class="hero-bottom">
+
+        <div class="social-links">
+          @for (social of socialLinks; track social.name) {
+            <a
+              [href]="social.url"
+              target="_blank"
+              rel="noopener noreferrer">
+              {{ social.name }} ↗
+            </a>
+          }
+        </div>
+
+        <div class="scroll-indicator">
+          <span class="scroll-line"></span>
+          SCROLL TO EXPLORE
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="hero-index">
+      <span>01</span>
+      <span>PORTFOLIO / 2026</span>
+    </div>
+
+  </div>
+
+</section>

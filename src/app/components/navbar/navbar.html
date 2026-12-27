@@ -1,0 +1,30 @@
+
+<header class="navbar">
+  <a class="logo" href="#home" (click)="closeMenu()">
+    V<span>.</span>
+  </a>
+
+  <button
+    class="menu-toggle"
+    type="button"
+    (click)="toggleMenu()"
+    [attr.aria-expanded]="menuOpen()"
+    aria-label="Toggle navigation">
+    <span></span>
+    <span></span>
+  </button>
+
+  <nav [class.open]="menuOpen()">
+    @for (link of navLinks; track link.label) {
+      <a
+        [href]="link.href"
+        (click)="closeMenu()">
+        {{ link.label }}
+      </a>
+    }
+
+    <a class="resume-link" href="/assets/resume.pdf" target="_blank">
+      Resume <span>↗</span>
+    </a>
+  </nav>
+</header>
